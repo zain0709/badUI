@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BEST WEBSITE (please don't leave)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1,000,000th visitor takeover -->
+  <div id="winner-overlay">
+    <div id="winner-box">
+      <div id="winner-close" onmouseenter="moveWinnerClose(this)">✕</div>
+      <div style="font-size:3em">🎉🎊🥳🎉🎊</div>
+      <h1>CONGRATULATIONS!!!</h1>
+      <p>YOU ARE OUR <strong>1,000,000<sup>TH</sup> VISITOR!!!</strong></p>
+      <p>You have won:</p>
+      <ul style="text-align:left; display:inline-block; margin:10px 0;">
+        <li>✅ A FREE iPHONE 15 PRO MAX</li>
+        <li>✅ $10,000 CASH (processing fee: $9,999)</li>
+        <li>✅ A LIFETIME SUPPLY OF CHEESE</li>
+        <li>✅ OUR DEEPEST RESPECT</li>
+      </ul>
+      <p style="font-size:0.65em; color:#aaa;">To claim your prize enter your SSN, mother's maiden name, and blood type.</p>
+      <input type="text" placeholder="Social Security Number" style="display:block; margin:6px auto; padding:6px; width:220px; font-family:Comic Sans MS,cursive;">
+      <input type="text" placeholder="Blood type (e.g. A+, Capricorn)" style="display:block; margin:6px auto; padding:6px; width:220px; font-family:Comic Sans MS,cursive;">
+      <button onclick="alert('ERROR: Prize claiming temporarily unavailable.\n\nPlease try again in 4–6 business years.')">CLAIM MY PRIZE</button>
+    </div>
+  </div>
+
+  <!-- Marquee because it's 1998 -->
+  <marquee behavior="alternate" scrollamount="15" style="background: lime; font-size: 2em; color: red;">
+    🌟 WELCOME TO THE BEST WEBSITE ON THE INTERNET 🌟 &nbsp;&nbsp;&nbsp; YOU WON A FREE IPHONE!!! &nbsp;&nbsp;&nbsp; DO NOT CLOSE THIS TAB &nbsp;&nbsp;&nbsp; 🔴 LIVE: <span id="viewer-count">47,291</span> PEOPLE WATCHING
+  </marquee>
+
+  <div id="cursor-follower">👁️</div>
+
+  <!-- Toolbar -->
+  <div id="toolbar">
+    <button class="toolbar-btn" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+    <button class="toolbar-btn" onclick="accessibilityFontSize()">A+ Accessibility</button>
+    <button class="toolbar-btn" onclick="translatePage()">🌐 Translate</button>
+    <button class="toolbar-btn" onclick="alert('Printing... (78 pages)')">🖨️ Print</button>
+    <span id="live-badge">🔴 LIVE &nbsp; <span id="viewer-count2">47,291</span> watching now</span>
+  </div>
+
+  <header id="main-header">
+    <h1 id="title">W E B S I T E</h1>
+    <p id="subtitle">Making the internet worse, one pixel at a time.</p>
+    <nav>
+      <button class="nav-btn" onclick="alert('That button does nothing. But you clicked it, didn\'t you.')">Home</button>
+      <button class="nav-btn" id="about-btn">About</button>
+      <button class="nav-btn" onclick="window.location=window.location">Refresh Page</button>
+      <button class="nav-btn" id="secret-btn">Do Not Click</button>
+    </nav>
+  </header>
+
+  <!-- Cookie banner that can never be dismissed -->
+  <div id="cookie-banner">
+    🍪 We use cookies. Also regular cookies. Also Oreos.
+    <button onclick="document.getElementById('cookie-banner').style.top = (Math.random() * 80) + '%'; document.getElementById('cookie-banner').style.left = (Math.random() * 80) + '%';">
+      Accept &amp; Close
+    </button>
+  </div>
+
+  <!-- Loading spinner that never ends -->
+  <div id="loading-section">
+    <div class="spinner"></div>
+    <p>Loading something important... (est. 4–7 business decades)</p>
+  </div>
+
+  <!-- Search bar -->
+  <div id="search-section">
+    <div id="search-bar">
+      <input type="text" id="search-input" placeholder="Search...">
+      <button onclick="doSearch()">🔍 Search</button>
+    </div>
+    <div id="search-results"></div>
+  </div>
+
+  <main>
+
+    <!-- CAPTCHA you can never solve -->
+    <section class="card" id="captcha-section">
+      <h2>PROVE YOU ARE HUMAN</h2>
+      <p id="captcha-prompt">Select all images that contain a traffic light:</p>
+      <div id="captcha-grid">
+        <div class="captcha-cell" onclick="this.classList.toggle('selected')">🐱</div>
+        <div class="captcha-cell" onclick="this.classList.toggle('selected')">🚦</div>
+        <div class="captcha-cell" onclick="this.classList.toggle('selected')">🌮</div>
+        <div class="captcha-cell" onclick="this.classList.toggle('selected')">🚦</div>
+        <div class="captcha-cell" onclick="this.classList.toggle('selected')">🦆</div>
+        <div class="captcha-cell" onclick="this.classList.toggle('selected')">🚦</div>
+        <div class="captcha-cell" onclick="this.classList.toggle('selected')">🚦</div>
+        <div class="captcha-cell" onclick="this.classList.toggle('selected')">🏠</div>
+        <div class="captcha-cell" onclick="this.classList.toggle('selected')">🚗</div>
+      </div>
+      <p id="captcha-shuffle-msg" style="color:#888; font-size:0.75em;">(images shuffle every 5 seconds for your security)</p>
+      <button onclick="verifyCaptcha()">Verify</button>
+    </section>
+
+    <!-- Backwards login -->
+    <section class="card">
+      <h2>Member Login</h2>
+      <p style="font-size:0.75em; color:#888;">Members get access to the same website but with a slightly different shade of background.</p>
+      <form onsubmit="loginAttempt(); return false;">
+        <label>Username: <input type="password" placeholder="enter username" id="login-user" autocomplete="off"></label><br><br>
+        <label>Password: <input type="text" placeholder="enter password" id="login-pass" autocomplete="off"></label><br><br>
+        <label style="font-size:0.75em; color:#888;"><input type="checkbox"> Remember me for 0.3 seconds</label><br><br>
+        <button type="submit" onmouseover="moveButton(this)">Log In</button>
+      </form>
+      <p style="font-size:0.7em; color:#666; margin-top:10px;">
+        <a href="#" onclick="alert('Your new password is: ************\n\nSecurity tip: do not share this with anyone.')">Forgot password?</a> &nbsp;|&nbsp;
+        <a href="#" onclick="alert('Account creation is invite-only.\n\nYou were not invited.')">Create account</a>
+      </p>
+    </section>
+
+    <!-- Shop -->
+    <section class="card" id="shop-section">
+      <h2>🛒 OUR ONLINE SHOP</h2>
+      <p id="cart-status" style="font-size:0.8em; color:#888;">Cart: <span id="cart-count">0</span> items &nbsp;|&nbsp; Total: $<span id="cart-total">0.00</span> &nbsp;<span style="font-size:0.8em; color:#555;">(items may be added without your consent)</span></p>
+      <div id="products">
+        <div class="product">
+          <div class="product-emoji">🪣</div>
+          <div class="product-name">Premium Bucket</div>
+          <div class="product-price">$847.99</div>
+          <button onclick="addToCart('Premium Bucket', 847.99)">Add to Cart</button>
+        </div>
+        <div class="product">
+          <div class="product-emoji">🧦</div>
+          <div class="product-name">Used Sock (single)</div>
+          <div class="product-price">$299.00</div>
+          <button onclick="addToCart('Used Sock (single)', 299)">Add to Cart</button>
+        </div>
+        <div class="product">
+          <div class="product-emoji">📎</div>
+          <div class="product-name">Slightly Bent Paperclip</div>
+          <div class="product-price">$1,200.00</div>
+          <button onclick="addToCart('Slightly Bent Paperclip', 1200)">Add to Cart</button>
+        </div>
+        <div class="product">
+          <div class="product-emoji">💨</div>
+          <div class="product-name">Fresh Air (jar not included)</div>
+          <div class="product-price">$49.99</div>
+          <button onclick="addToCart('Fresh Air', 49.99)">Add to Cart</button>
+        </div>
+        <div class="product">
+          <div class="product-emoji">🪨</div>
+          <div class="product-name">Pet Rock (unresponsive)</div>
+          <div class="product-price">$399.00</div>
+          <button onclick="addToCart('Pet Rock', 399)">Add to Cart</button>
+        </div>
+        <div class="product">
+          <div class="product-emoji">📦</div>
+          <div class="product-name">Mystery Box (empty)</div>
+          <div class="product-price">$750.00</div>
+          <button onclick="addToCart('Mystery Box', 750)">Add to Cart</button>
+        </div>
+      </div>
+      <button style="margin-top:16px; background:red; color:white;" onclick="alert('Checkout is down for maintenance.\n\nYour cart has been saved.\n\nWe have charged your card anyway.')">Proceed to Checkout</button>
+    </section>
+
+    <!-- Subscribe form with maximum friction -->
+    <section class="card">
+      <h2>Subscribe to Our Newsletter</h2>
+      <p style="font-size:0.5em; color: #999">(We send 47 emails per day)</p>
+      <form onsubmit="return false;">
+        <label>Email: <input type="email" placeholder="your@email.com" required></label><br><br>
+        <label>Confirm Email: <input type="email" placeholder="same email again"></label><br><br>
+        <label>Confirm Email Again (just to be safe): <input type="email" placeholder="yes, once more"></label><br><br>
+        <label>Mother's maiden name: <input type="text" placeholder="for security purposes"></label><br><br>
+        <label>Favorite cheese: <input type="text" placeholder="required"></label><br><br>
+        <label>Blood type: <input type="text" placeholder="e.g. B+, O-, Capricorn"></label><br><br>
+        <label>Shoe size (in metric): <input type="number" placeholder="cm²"></label><br><br>
+        <label>
+          <input type="checkbox" required> I agree to the Terms of Service
+        </label>
+        <a href="#" onclick="alert('The Terms of Service is 847 pages long.\n\nPage 1: You agree.\nPages 2–847: You really agree.')"> (read them)</a><br>
+        <label>
+          <input type="checkbox" required> I agree to receive emails about emails about our emails
+        </label><br>
+        <label>
+          <input type="checkbox"> I am not a raccoon (optional but recommended)
+        </label><br>
+        <label>
+          <input type="checkbox" id="tos-read-check"> I have read and understood all of the above <span style="font-size:0.75em; color:#666;">(unchecks on scroll)</span>
+        </label><br><br>
+        <button type="submit" id="submit-btn" onmouseover="moveButton(this)">Subscribe</button>
+      </form>
+    </section>
+
+    <!-- Star rating that runs away -->
+    <section class="card">
+      <h2>Rate Your Experience</h2>
+      <p style="font-size:0.8em; color:#888;">Hover over a star to rate (stars may be shy)</p>
+      <div id="star-rating">
+        <span class="star">⭐</span>
+        <span class="star">⭐</span>
+        <span class="star">⭐</span>
+        <span class="star">⭐</span>
+        <span class="star">⭐</span>
+      </div>
+      <p id="star-msg" style="font-size:0.8em; color:#888; margin-top:8px;"></p>
+    </section>
+
+    <!-- Fake 5-star reviews -->
+    <section class="card">
+      <h2>⭐⭐⭐⭐⭐ Customer Reviews</h2>
+      <p style="font-size:0.75em; color:#888;">Showing 4 of 4 reviews (all 5 stars, coincidentally)</p>
+      <div class="review">
+        <strong>GregFromAccounting</strong> — ⭐⭐⭐⭐⭐
+        <p>"This website destroyed my marriage, gave my laptop a sentient virus, and charged me $400 for something called 'ambient bandwidth.' Five stars."</p>
+      </div>
+      <div class="review">
+        <strong>TotallyRealHuman_2003</strong> — ⭐⭐⭐⭐⭐
+        <p>"I came here to buy a bucket and left bucketless, $847 lighter, and somehow subscribed to three newsletters I never asked for. Incredible experience."</p>
+      </div>
+      <div class="review">
+        <strong>NotABot_[object Object]</strong> — ⭐⭐⭐⭐⭐
+        <p>"The eye cursor following me made me feel seen for the first time in years. I do have one complaint but the 1-star button kept moving so here we are."</p>
+      </div>
+      <div class="review">
+        <strong>Anonymous (IP: [REDACTED])</strong> — ⭐⭐⭐⭐⭐
+        <p>"I tried to leave. The website said 'no'. It was right. I'm still here. I live here now. Please send snacks."</p>
+      </div>
+    </section>
+
+    <!-- Contrast nightmare -->
+    <section class="card" id="contrast-section">
+      <h2>IMPORTANT INFORMATION</h2>
+      <p class="invisible-text">This text is extremely important. You should read it carefully. It contains the secret to life. Too bad you can't see it.</p>
+      <p style="color: white; background: white;">Hidden in plain sight.</p>
+      <p style="font-size: 0.3em; color: #eee;">* Offer not valid anywhere. Results may vary. Side effects include: confusion, mild existential dread, and an uncontrollable urge to close this tab. By reading this you agree to disagree.</p>
+    </section>
+
+    <!-- Countdown to nothing -->
+    <section class="card">
+      <h2>⏰ FLASH SALE ENDS IN:</h2>
+      <div id="countdown">
+        <span id="cd-h">23</span>:<span id="cd-m">59</span>:<span id="cd-s">59</span>
+      </div>
+      <p style="text-align:center; font-size:0.75em; color:#888; margin-top:8px;">(the sale already ended in 2019. we just like the urgency.)</p>
+    </section>
+
+    <!-- Preference dropdown -->
+    <section class="card">
+      <h2>Choose Your Preference</h2>
+      <p style="font-size:0.8em; color:#888;">All options are available to you.</p>
+      <select id="preference-select" onchange="forcePotato(this)" style="font-family: Comic Sans MS, cursive; font-size:1.1em; padding:8px; width:100%; background:#111; color:lime; border:2px solid lime; margin-bottom:10px;">
+        <option value="potato">Potato</option>
+        <option value="a">Option A (recommended)</option>
+        <option value="b">Option B</option>
+        <option value="c">The Good One</option>
+        <option value="d">Not Potato</option>
+        <option value="e">Literally Anything Else</option>
+        <option value="f">Please Not Potato</option>
+      </select>
+      <p id="pref-msg" style="font-size:0.85em; color:#888;">You selected: <strong style="color:lime;">Potato</strong>. Excellent choice.</p>
+    </section>
+
+    <!-- Slider going the wrong way -->
+    <section class="card">
+      <h2>How satisfied are you? (10 = worst, 0 = best)</h2>
+      <input type="range" min="0" max="10" value="5" style="direction: rtl; width: 100%;" oninput="document.getElementById('slider-val').textContent = this.value">
+      <p>Your score: <span id="slider-val">5</span> <span style="font-size:0.8em; color:gray">(we'll round it up to 10 anyway)</span></p>
+    </section>
+
+    <!-- Fake progress bar -->
+    <section class="card">
+      <h2>Your Order Status</h2>
+      <div id="progress-bar-container">
+        <div id="progress-bar"></div>
+      </div>
+      <p id="progress-label">Preparing your order...</p>
+    </section>
+
+    <!-- Broken image gallery -->
+    <section class="card">
+      <h2>Our Beautiful Photo Gallery</h2>
+      <div id="gallery">
+        <div class="gallery-item">🖼️<br><small>photo1.jpg (loading...)</small></div>
+        <div class="gallery-item">🖼️<br><small>photo2.jpg (loading...)</small></div>
+        <div class="gallery-item">🖼️<br><small>definitely_not_a_virus.exe.jpg (loading...)</small></div>
+        <div class="gallery-item">🖼️<br><small>IMG_00000001_final_FINAL_v3.jpg (loading...)</small></div>
+        <div class="gallery-item">🖼️<br><small>[Object object] (loading...)</small></div>
+        <div class="gallery-item">🖼️<br><small>NaN (loading...)</small></div>
+      </div>
+    </section>
+
+    <!-- Popup that keeps coming back -->
+    <div id="popup" class="popup-overlay">
+      <div class="popup-box">
+        <h2>WAIT! Before you go...</h2>
+        <p>Would you like to sign up for our newsletter?</p>
+        <button onclick="dismissPopup()">Yes please!</button>
+        <button onclick="dismissPopup()">No thanks, I hate good deals</button>
+        <button onclick="dismissPopup()">Maybe later</button>
+        <button onclick="dismissPopup()">I already subscribed (lie)</button>
+        <p style="font-size:0.6em">You will see this again in 3 seconds.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Live chat widget -->
+  <div id="chat-widget">
+    <div id="chat-header" onclick="toggleChat()">
+      💬 Live Support &nbsp;<span id="chat-dot">🟢</span> <span id="chat-status-text">Online</span>
+    </div>
+    <div id="chat-body" class="chat-hidden">
+      <div id="chat-messages"></div>
+      <div id="chat-input-row">
+        <input type="text" id="chat-input" placeholder="Type a message..." onkeydown="if(event.key==='Enter') sendChat()">
+        <button onclick="sendChat()">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2003 WEBSITE INC. All rights reserved. Some rights also reserved. Most rights reserved. No rights actually reserved.</p>
+    <p style="font-size: 0.6em;">Best viewed in Internet Explorer 6 at 800x600 resolution. Not responsible for any psychological damage.</p>
+    <p>
+      <a href="#" onclick="alert('404')">Privacy Policy</a> |
+      <a href="#" onclick="alert('403')">Terms of Use</a> |
+      <a href="#" onclick="alert('500 Internal Server Error')">Contact Us</a> |
+      <a href="#" onclick="document.body.style.transform='rotate(180deg)'">Accessibility</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

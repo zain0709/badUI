@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>localhost:3000</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #ffffff;
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      color: #202124;
+    }
+
+    .error-container {
+      max-width: 560px;
+      padding: 60px 20px;
+      text-align: left;
+    }
+
+    .dino {
+      font-size: 5em;
+      display: block;
+      margin-bottom: 20px;
+      user-select: none;
+    }
+
+    h1 {
+      font-size: 1.6em;
+      font-weight: 400;
+      margin-bottom: 16px;
+      color: #202124;
+    }
+
+    .error-code {
+      font-size: 0.85em;
+      color: #70757a;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 0.95em;
+      color: #70757a;
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+
+    details {
+      margin: 20px 0;
+      font-size: 0.85em;
+      color: #70757a;
+    }
+
+    summary {
+      cursor: pointer;
+      color: #1a73e8;
+    }
+
+    summary:hover {
+      text-decoration: underline;
+    }
+
+    details p {
+      margin-top: 8px;
+      padding-left: 12px;
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    button {
+      background: #1a73e8;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      padding: 10px 22px;
+      font-size: 0.9em;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    button:hover {
+      background: #1557b0;
+    }
+
+    button.secondary {
+      background: transparent;
+      color: #1a73e8;
+      border: 1px solid #dadce0;
+    }
+
+    button.secondary:hover {
+      background: #f8f9fa;
+    }
+
+    /* THE SECRET */
+    #secret {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 10px;
+      height: 10px;
+      background: #ff0000;
+      cursor: default;
+      z-index: 9999;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="error-container">
+    <span class="dino">🦕</span>
+    <h1>This site can't be reached</h1>
+    <p class="error-code">localhost refused to connect.</p>
+    <p>Try:</p>
+    <p>
+      &bull; Checking the connection<br>
+      &bull; Checking the proxy and the firewall<br>
+      &bull; Running Windows Network Diagnostics
+    </p>
+    <p class="error-code">ERR_CONNECTION_REFUSED</p>
+
+    <details>
+      <summary>Learn more</summary>
+      <p>The webpage at <strong>http://localhost:3000/</strong> might be temporarily down or it may have moved permanently to a new web address.</p>
+      <p>That's all we know.</p>
+    </details>
+
+    <div class="btn-row">
+      <button onclick="location.reload()">Reload</button>
+      <button class="secondary" onclick="alert('No details. There are no details. There have never been details.')">Details</button>
+    </div>
+  </div>
+
+  <!-- 1x1 secret pixel, bottom-left corner -->
+  <div id="secret" onclick="window.location='error.html'"></div>
+
+</body>
+</html>

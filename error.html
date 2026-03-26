@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aw, Snap!</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #ffffff;
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      color: #202124;
+    }
+
+    .error-container {
+      max-width: 560px;
+      padding: 60px 20px;
+      text-align: left;
+    }
+
+    .icon {
+      font-size: 5em;
+      display: block;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 2em;
+      font-weight: 400;
+      margin-bottom: 20px;
+      color: #202124;
+    }
+
+    p {
+      font-size: 0.95em;
+      color: #70757a;
+      line-height: 1.7;
+      margin-bottom: 12px;
+    }
+
+    .error-code {
+      font-size: 0.8em;
+      color: #bbb;
+      margin-top: 20px;
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 12px;
+      margin-top: 28px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      background: #1a73e8;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      padding: 10px 22px;
+      font-size: 0.9em;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    button:hover { background: #1557b0; }
+
+    button.secondary {
+      background: transparent;
+      color: #1a73e8;
+      border: 1px solid #dadce0;
+    }
+
+    button.secondary:hover { background: #f8f9fa; }
+
+    /* fake "report" dialog that appears after clicking Reload */
+    #report-dialog {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+    }
+
+    #report-dialog.show {
+      display: flex;
+    }
+
+    .dialog-box {
+      background: white;
+      border-radius: 8px;
+      padding: 28px 32px;
+      max-width: 400px;
+      width: 90%;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+    }
+
+    .dialog-box h2 {
+      font-size: 1.1em;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .dialog-box p {
+      font-size: 0.88em;
+      margin-bottom: 16px;
+    }
+
+    .dialog-box textarea {
+      width: 100%;
+      height: 80px;
+      border: 1px solid #dadce0;
+      border-radius: 4px;
+      padding: 8px;
+      font-size: 0.85em;
+      font-family: monospace;
+      resize: none;
+      color: #70757a;
+      background: #f8f9fa;
+      margin-bottom: 16px;
+    }
+
+    .dialog-btns {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .dialog-btns button {
+      padding: 8px 18px;
+      font-size: 0.88em;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="error-container">
+    <span class="icon">😵</span>
+    <h1>Aw, Snap!</h1>
+    <p>Something went wrong while displaying this webpage.</p>
+    <p>
+      To continue, reload or go to another page.<br>
+      <strong>Error code:</strong> <code>RESULT_CODE_KILLED_BAD_MESSAGE</code>
+    </p>
+    <p>This page has consumed all available memory, sent 14 unauthorized network requests, attempted to access your webcam, and briefly became sentient. It has been terminated for your safety.</p>
+
+    <p class="error-code">Memory used: 47.3 GB &nbsp;|&nbsp; Uptime before crash: 0.4s &nbsp;|&nbsp; Crashes today: 11</p>
+
+    <div class="btn-row">
+      <button onclick="document.getElementById('report-dialog').classList.add('show')">Reload</button>
+      <button class="secondary" onclick="history.back()">Back to Safety</button>
+    </div>
+  </div>
+
+  <!-- fake "send report" dialog triggered by Reload -->
+  <div id="report-dialog">
+    <div class="dialog-box">
+      <h2>Send crash report to Google?</h2>
+      <p>The following data will be sent. Definitely not your search history.</p>
+      <textarea readonly>crash_type: RESULT_CODE_KILLED_BAD_MESSAGE
+pid: 38471
+memory_pressure: CRITICAL
+search_history: [REDACTED]
+clipboard_contents: [REDACTED]
+last_8_passwords: [REDACTED]
+embarrassing_tabs: 7
+uptime_ms: 412
+url: http://localhost:3000/
+emotional_state: vulnerable</textarea>
+      <div class="dialog-btns">
+        <button class="secondary" onclick="document.getElementById('report-dialog').classList.remove('show')">Cancel</button>
+        <button onclick="window.location='site.html'">Send &amp; Reload</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
